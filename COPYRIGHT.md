@@ -40,4 +40,4 @@ Los contenidos de terceros, incluidos los reglamentos de la FIE, están sujetos 
 
 FIE 規則等第三方內容適用各權利人的使用條款。OPEN FENCING 不主張第三方權利。
 
-Contact: open-fencing@dotmail.com
+Contact: worldopenfencing@gmail.com
